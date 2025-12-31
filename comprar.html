@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compra de Servicios</title>
+  <link rel="stylesheet" href="./styles3.css">
+</head>
+<body>
+  <header>
+    <h1>Compra de Servicios</h1>
+  </header>
+
+  <main>
+    <div class="service">
+      <h2>Nivel 1</h2>
+      <p>Es el nivel más basico, en este podrás acceder al contenido exclusivo y una entrada por mes</p>
+      <button class="buy-button" onclick="buyService('Básico')">Comprar</button>
+    </div>
+    <div class="service">
+      <h2>Nivel 2</h2>
+      <p>En este nivel podrás acceder a todo lo del nivel 1 junto a la camiseta gratis. La cantidad de entradas aumenta de 1 a 2 por mes</p>
+      <button class="buy-button" onclick="buyService('Estándar')">Comprar</button>
+    </div>
+    <div class="service">
+      <h2>Nivel 3</h2>
+      <p>Este nivel es para el verdadero aficionado del Faadi. Contiene todo lo del nivel 1 y 2 junto a la foto con el equipo y demás experiencias. La cantidad de entradas aumenta de 2 a "Ilimitadas" por mes</p>
+      <button class="buy-button" onclick="buyService('Premium')">Comprar</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2023 Faadi. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
